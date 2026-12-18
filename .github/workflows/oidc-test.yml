@@ -1,0 +1,21 @@
+name: OIDC test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  assume-role:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: arn:aws:iam::978150176738:role/github-oidc-demo
+          aws-region: us-east-1
+
+      - name: Who am I
+        run: aws sts get-caller-identity
