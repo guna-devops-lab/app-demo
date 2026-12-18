@@ -1,0 +1,17 @@
+name: Policy test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: GitHub-authored action
+        uses: actions/checkout@v4
+
+      - name: Third-party action
+        uses: hashicorp/setup-terraform@v3
+
+      - name: Show result
+        run: terraform version
