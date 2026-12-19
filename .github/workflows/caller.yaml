@@ -1,0 +1,11 @@
+name: Caller
+
+on:
+  workflow_dispatch:
+
+jobs:
+  call-build:
+    uses: guna-devops-lab/shared-workflows/.github/workflows/build.yml@main
+    with:
+      runner: ubuntu-latest
+    secrets: inherit
