@@ -7,5 +7,5 @@ jobs:
   call-build:
     uses: guna-devops-lab/shared-workflows/.github/workflows/build.yaml@main
     with:
-      runner: ubuntu-latest
+      runner: ubuntu-22.04
     secrets: inherit
