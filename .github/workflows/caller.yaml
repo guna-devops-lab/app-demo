@@ -5,7 +5,7 @@ on:
 
 jobs:
   call-build:
-    uses: guna-devops-lab/shared-workflows/.github/workflows/build.yml@main
+    uses: guna-devops-lab/shared-workflows/.github/workflows/build.yaml@main
     with:
       runner: ubuntu-latest
     secrets: inherit
