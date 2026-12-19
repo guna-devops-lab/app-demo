@@ -12,7 +12,7 @@ jobs:
         uses: guna-devops-lab/shared-workflows/.github/actions/greet-check@main
         with:
           name: Guna
-          token: ${{ secrets.APP_TOKEN }}
+          # token: ${{ secrets.APP_TOKEN }}
 
       - name: Show output
         run: echo "Token status is ${{ steps.greet.outputs.token-status }}"
